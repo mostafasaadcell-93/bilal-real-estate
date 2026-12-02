@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bilal Real Estate</title>
+<meta name="description" content="Bilal Real Estate helps you find the right property in Lebanon: luxury apartments, villas and investments, each with a video tour.">
+<meta name="theme-color" content="#0a1830">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bilal Real Estate">
+<meta property="og:title" content="Bilal Real Estate | The right property in Lebanon">
+<meta property="og:description" content="Luxury apartments, villas and investment land from Downtown Beirut to Jiyeh. Watch the tour, then book a viewing.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600&family=Tajawal:wght@400;500;700&family=Marcellus&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="preload" as="image" href="assets/media/sunset-terrace.webp" fetchpriority="high">
+<script>
+  (function () {
+    var h = document.documentElement; h.classList.add("js");
+    var seen = false;
+    try { seen = sessionStorage.getItem("br-intro") === "1"; } catch (e) {}
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!seen && !still) h.classList.add("show-intro");
+    /* Arabic first, like his posts. English only if the visitor picked it before. */
+    var lang = "ar";
+    try { lang = localStorage.getItem("br-lang") === "en" ? "en" : "ar"; } catch (e) {}
+    h.lang = lang; h.dir = lang === "ar" ? "rtl" : "ltr";
+    if (lang === "ar") { h.classList.add("i18n-wait"); setTimeout(function () { h.classList.remove("i18n-wait"); }, 2000); }
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Bilal Real Estate",
+  "description": "Helping you find the right property in Lebanon. Luxury apartments, villas and investments.",
+  "telephone": "+96181319319",
+  "areaServed": ["Beirut", "Mount Lebanon"],
+  "sameAs": ["https://instagram.com/bilal.real.estate", "https://www.facebook.com/share/1BshBugPhX/"]
+}
+</script>
+<script>
+  /* Visit counter: Vercel Web Analytics, loaded only on the live site (enable Analytics in the Vercel project) */
+  if (!/claude\.ai|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname)) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    var va = document.createElement("script"); va.defer = true; va.src = "/_vercel/insights/script.js"; document.head.appendChild(va);
+  }
+</script>
+</head>
+<body>
+
+<!-- The gold house from the Bilal logo -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="house" viewBox="0 0 100 52">
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 30 L50 6 L86 30"/>
+      <path d="M24 24 V47 M76 24 V47"/>
+      <path d="M68 17 V9 H74 V21"/>
+      <rect x="43" y="26" width="14" height="12" rx="1"/>
+      <path d="M50 26 V38 M43 32 H57"/>
+      <path d="M4 47 H96"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- Opening intro: a blue-hour sky, the sun rises, the gold house draws, the name settles under it -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-sun"></div>
+  <div class="intro-logo">
+    <svg class="intro-house" viewBox="0 0 100 52">
+      <path d="M14 30 L50 6 L86 30" pathLength="1"/>
+      <path d="M24 24 V47 M76 24 V47" pathLength="1"/>
+      <path d="M68 17 V9 H74 V21" pathLength="1"/>
+      <path d="M43 26 H57 V38 H43 Z M50 26 V38 M43 32 H57" pathLength="1"/>
+      <path d="M4 47 H96" pathLength="1"/>
+    </svg>
+    <span class="intro-word">BILAL</span>
+    <span class="intro-line"></span>
+    <span class="intro-sub">REAL ESTATE</span>
+  </div>
+  <p class="intro-skip">Tap to skip</p>
+</div>
+
+<header class="site-header">
+  <div class="shell bar">
+    <a class="brand" href="#home" data-go="home" aria-label="Bilal Real Estate, home">
+      <span class="logo"><svg class="logo-house" aria-hidden="true"><use href="#house"/></svg><span class="logo-text"><span class="logo-word">BILAL</span><span class="logo-sub">REAL ESTATE</span></span></span>
+    </a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#home" data-go="home" data-tab="home">Home</a>
+      <a href="#properties" data-go="properties" data-tab="properties">Properties</a>
+      <a href="#about" data-go="about" data-tab="about">About</a>
+      <a href="#contact" data-go="contact" data-tab="contact">Contact</a>
+    </nav>
+    <div class="bar-tools">
+      <a class="saved-link" href="#saved" data-go="saved" aria-label="Saved properties">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1Z"/></svg>
+        <span data-saved-count>0</span>
+      </a>
+      <button class="lang" type="button" data-lang-toggle>English</button>
+      <a class="btn gold small hide-s" href="#sell" data-go="sell">Sell your property</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HOME ================= -->
+  <section class="view" id="view-home" aria-label="Home">
+    <div class="hero">
+      <div class="hero-slides" data-hero-slides>
+        <div class="hero-slide is-on" data-img="sunset-terrace" data-eager></div>
+        <div class="hero-slide" data-img="sea-arch"></div>
+        <div class="hero-slide" data-img="city-glass"></div>
+      </div>
+      <div class="hero-sky"></div>
+      <div class="shell hero-inner">
+        <p class="hero-kicker"><span>Bilal Real Estate</span></p>
+        <h1 class="hero-title">The right property<br><em>in Lebanon</em></h1>
+        <span class="goldline" aria-hidden="true"></span>
+        <p class="hero-lead">Luxury apartments, villas and investments. Every property filmed, every question answered before you visit.</p>
+      </div>
+      <div class="shell search-wrap">
+        <form class="search" data-search aria-label="Search properties">
+          <div class="deal-tabs" role="tablist" aria-label="What are you looking for">
+            <button type="button" role="tab" data-mode="buy" aria-selected="true">Buy</button>
+            <button type="button" role="tab" data-mode="invest" aria-selected="false">Invest</button>
+            <button type="button" role="tab" data-mode="sell" aria-selected="false">Sell</button>
+          </div>
+          <div class="search-fields">
+            <label class="sf" for="s-type"><span>Property type</span><select id="s-type" name="type" data-type-options></select></label>
+            <label class="sf" for="s-area"><span>Location</span><select id="s-area" name="region" data-region-options></select></label>
+            <label class="sf" for="s-size"><span>Size</span><select id="s-size" name="size" data-size-options></select></label>
+            <button class="btn gold" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>Search</span></button>
+          </div>
+        </form>
+      </div>
+      <div class="hero-dots" data-hero-dots aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    </div>
+
+    <section class="band shell" aria-labelledby="latest-title">
+      <div class="feed-head">
+        <div class="feed-id">
+          <span class="feed-ring"><svg aria-hidden="true"><use href="#house"/></svg></span>
+          <div>
+            <b dir="ltr">bilal.real.estate</b>
+            <span>Modern real estate creator</span>
+          </div>
+        </div>
+        <div class="feed-copy">
+          <h2 class="title" id="latest-title">Fresh from the feed</h2>
+          <p class="muted">The properties on Bilal's Instagram, with the details in one place.</p>
+        </div>
+        <a class="btn line small" data-ig target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+      <div class="grid posters" data-latest></div>
+      <div class="center-row"><a class="link" href="#properties" data-go="properties">View all properties</a></div>
+    </section>
+
+    <section class="pillars" aria-labelledby="pillars-title">
+      <div class="shell">
+        <h2 class="title light" id="pillars-title">What are you looking for?</h2>
+        <div class="pillar-grid">
+          <a class="pillar" href="#properties" data-go="t-Apartment">
+            <span class="frame" data-img="city-glass"></span>
+            <span class="pillar-copy"><span class="pillar-n">01</span><b>Luxury apartments</b><small>Sea, city and sunset views</small></span>
+          </a>
+          <a class="pillar" href="#properties" data-go="t-Villa">
+            <span class="frame" data-img="pool-villa"></span>
+            <span class="pillar-copy"><span class="pillar-n">02</span><b>Villas</b><small>Pools, gardens and privacy</small></span>
+          </a>
+          <a class="pillar" href="#properties" data-go="t-Land">
+            <span class="frame" data-img="topo-land"></span>
+            <span class="pillar-copy"><span class="pillar-n">03</span><b>Investments</b><small>Land with a future</small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-band" aria-labelledby="story-title">
+      <div class="shell story-grid">
+        <div class="story-copy">
+          <span class="label">Before you buy or sell</span>
+          <h2 class="title" id="story-title">Watch this first</h2>
+          <p class="lead">The signs that made Bilal think twice before buying property. Tap through like a story, or jump to a sign.</p>
+          <ol class="story-index" data-story-index></ol>
+        </div>
+        <div class="phone" data-story>
+          <div class="story-bars" data-story-bars></div>
+          <div class="story-slides" data-story-slides aria-live="polite"></div>
+          <button class="story-tap prev" type="button" data-story-prev aria-label="Previous"></button>
+          <button class="story-tap next" type="button" data-story-next aria-label="Next"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sell-band" id="sell" aria-labelledby="sell-title">
+      <div class="shell band sell-grid">
+        <div class="sell-copy">
+          <svg class="sell-house" aria-hidden="true"><use href="#house"/></svg>
+          <h2 class="title light" id="sell-title">Selling your property?</h2>
+          <span class="goldline start" aria-hidden="true"></span>
+          <p class="lead">Bilal films it, posts it and puts it in front of serious buyers. Send the basics and he calls you back.</p>
+          <ul class="ticks">
+            <li>A visit and an honest price before anything is signed</li>
+            <li>A cinematic video tour on Instagram and Facebook</li>
+            <li>Only serious, qualified buyers at your door</li>
+          </ul>
+        </div>
+        <div class="sell-card">
+          <div data-sell-slot></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-band" aria-labelledby="map-title">
+      <div class="shell band map-grid">
+        <div class="map-copy">
+          <span class="label">Where we work</span>
+          <h2 class="title light" id="map-title">From Downtown to Jiyeh</h2>
+          <p class="muted">Beirut, the coast south of the city and the green hills above it.</p>
+          <ul class="map-legend" data-map-legend></ul>
+          <p class="fine-note">Pins are approximate. Exact addresses are shared when you book a viewing.</p>
+        </div>
+        <div class="map-wrap" data-map></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= PROPERTIES ================= -->
+  <section class="view" id="view-properties" aria-labelledby="props-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <span class="label">Bilal Real Estate</span>
+        <h1 class="title xl" id="props-title">Properties</h1>
+        <span class="goldline" aria-hidden="true"></span>
+        <p class="lead">Apartments, villas and investment land, from Downtown Beirut to Jiyeh.</p>
+      </div>
+    </div>
+    <div class="filterbar">
+      <div class="shell filters" data-filters></div>
+    </div>
+    <div class="shell band tight">
+      <p class="count" data-count aria-live="polite"></p>
+      <div class="grid posters" data-results></div>
+    </div>
+  </section>
+
+  <!-- ================= LISTING ================= -->
+  <section class="view" id="view-listing" hidden>
+    <div class="listing-hero" data-listing-hero></div>
+    <div class="shell" data-thumbs></div>
+    <div class="shell listing" data-listing></div>
+    <section class="shell band" aria-labelledby="similar-title">
+      <h2 class="title" id="similar-title">You may also like</h2>
+      <div class="grid posters" data-similar></div>
+    </section>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="view" id="view-about" aria-labelledby="about-title" hidden>
+    <div class="page-head photo">
+      <div class="page-head-photo" data-img="glass-tower"></div>
+      <div class="shell">
+        <span class="label">About</span>
+        <h1 class="title xl" id="about-title">Bilal Real Estate</h1>
+        <span class="goldline" aria-hidden="true"></span>
+        <p class="lead">Helping you find the right property in Lebanon.</p>
+      </div>
+    </div>
+    <div class="shell band about-intro">
+      <div class="about-quote">
+        <svg class="about-house" aria-hidden="true"><use href="#house"/></svg>
+        <p>Modern real estate creator.</p>
+      </div>
+      <div class="prose">
+        <p>Bilal Real Estate is a Lebanese real estate brand built on video. Every apartment, villa and plot of land is visited, filmed and posted with the facts up front: the area, the size and what makes it special.</p>
+        <p>Before you spend a weekend on viewings, you can already see the light, the view and the finishes. When something feels right, Bilal books the visit, answers the hard questions honestly and stays with you until the keys change hands.</p>
+        <p class="sig"><strong>Bilal</strong><span>Bilal Real Estate</span></p>
+      </div>
+    </div>
+    <div class="services-band">
+      <div class="shell band">
+        <h2 class="title">What we do</h2>
+        <div class="services">
+          <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V14l14-8 14 8v28M4 42h40M18 20h4M26 20h4M18 28h4M26 28h4M21 42v-7h6v7"/></svg><h3>Luxury apartments</h3><p>Sea, city and sunset views across Beirut and the coast.</p></article>
+          <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 40h40M8 40V22l16-12 16 12v18M19 40V30h10v10M4 46c4-2 8-2 12 0s8 2 12 0 8-2 12 0"/></svg><h3>Villas</h3><p>Private homes with pools, gardens and room to breathe.</p></article>
+          <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34c7-6 14-6 18-2s11 4 18-2M10 26l8-10 6 6 8-12 8 12M24 4v6"/></svg><h3>Investments</h3><p>Land and units chosen for the value they hold and grow.</p></article>
+          <article><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="28" height="24" rx="3"/><path d="m34 20 8-5v18l-8-5"/></svg><h3>Video tours</h3><p>Every listing filmed, so you see it before you visit.</p></article>
+        </div>
+      </div>
+    </div>
+    <div class="shell band" aria-labelledby="sell-steps">
+      <h2 class="title" id="sell-steps">How we sell your property</h2>
+      <ol class="steps">
+        <li><h3>Send the basics</h3><p>Type, area, size and your expected price, on WhatsApp or through the form.</p></li>
+        <li><h3>We visit and price it</h3><p>Bilal sees the property and gives you an honest price for today's market.</p></li>
+        <li><h3>We film it</h3><p>A cinematic tour and a clean post, the way his feed looks.</p></li>
+        <li><h3>Serious buyers only</h3><p>We answer the questions and filter the visits before anyone comes to your door.</p></li>
+        <li><h3>Closing</h3><p>We stay with you through the paperwork until the deal is done.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="view" id="view-contact" aria-labelledby="contact-title" hidden>
+    <div class="page-head">
+      <div class="shell">
+        <span class="label">Contact</span>
+        <h1 class="title xl" id="contact-title">Talk to Bilal</h1>
+        <span class="goldline" aria-hidden="true"></span>
+        <p class="lead">Book a viewing, ask for a price, or sell your property.</p>
+      </div>
+    </div>
+    <div class="shell band contact-grid">
+      <div class="contact-info">
+        <div>
+          <h2 class="title m">Call or WhatsApp</h2>
+          <p class="big-num" data-phone></p>
+          <div class="mini" data-phone-actions></div>
+        </div>
+        <div>
+          <h2 class="title m">Watch the tours</h2>
+          <ul class="socials" data-socials></ul>
+        </div>
+        <div class="contact-note">
+          <h2 class="title m">Selling your property?</h2>
+          <p class="muted">Send the details and Bilal will call you back.</p>
+          <a class="btn line" href="#sell" data-go="sell">Sell your property</a>
+        </div>
+      </div>
+      <div class="form-card">
+        <h2 class="title m">Book a viewing</h2>
+        <p class="muted">Pick a property and a time. Your request opens in WhatsApp, ready to send.</p>
+        <div data-form-slot="contact"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell foot">
+    <div class="foot-brand">
+      <span class="logo"><svg class="logo-house" aria-hidden="true"><use href="#house"/></svg><span class="logo-text"><span class="logo-word">BILAL</span><span class="logo-sub">REAL ESTATE</span></span></span>
+      <p>Helping you find the right property in Lebanon.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#home" data-go="home">Home</a>
+      <a href="#properties" data-go="properties">Properties</a>
+      <a href="#about" data-go="about">About</a>
+      <a href="#contact" data-go="contact">Contact</a>
+      <a href="#sell" data-go="sell">Sell your property</a>
+    </nav>
+    <div class="foot-contact" data-foot-contact></div>
+  </div>
+  <div class="shell fine">© <span data-year>2026</span> Bilal Real Estate. Lebanon.</div>
+</footer>
+
+<dialog class="sheet" id="viewingSheet" aria-labelledby="sheet-title">
+  <div class="sheet-inner">
+    <div class="sheet-top">
+      <h2 class="title m" id="sheet-title">Book a viewing</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Close">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      </button>
+    </div>
+    <div data-form-slot="sheet"></div>
+  </div>
+</dialog>
+
+<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+  <button class="icon-btn lb-close" type="button" data-lb-close aria-label="Close photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <button class="lb-nav prev" type="button" data-lb-prev aria-label="Previous photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2L4 8l6 6" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button>
+  <button class="lb-nav next" type="button" data-lb-next aria-label="Next photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2l6 6-6 6" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<a class="fab" data-wa-general target="_blank" rel="noopener" aria-label="Chat with Bilal on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+</a>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
